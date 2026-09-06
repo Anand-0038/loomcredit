@@ -6,6 +6,8 @@ from urllib.parse import urlparse
 from playwright.sync_api import Page, sync_playwright
 
 
+import utils.transport
+import utils.session
 BASE_URL = os.environ.get("LOOMCREDIT_BASE_URL", "http://localhost:3000").rstrip(
     "/"
 )
